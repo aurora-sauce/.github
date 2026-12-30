@@ -6,13 +6,15 @@ A small, cooking-themed programming language for learning.
 Code it. Mix it. Taste it.
 
 Official site: https://aurorasauce.vercel.app
-- [aurorasauce-site](https://github.com/aurora-sauce/aurorasauce-site) — Official site and playground
-- [vscode-aurorasauce](https://github.com/aurora-sauce/vscode-aurorasauce) — VS Code extension
 
 ## Repositories
 
 - [aurorasauce](https://github.com/aurora-sauce/aurorasauce) — The
-  interpreter, examples, playground, and documentation
+  interpreter, examples, and documentation
+- [aurorasauce-site](https://github.com/aurora-sauce/aurorasauce-site) —
+  Official site and playground
+- [vscode-aurorasauce](https://github.com/aurora-sauce/vscode-aurorasauce) —
+  VS Code extension
 
 ## Notes
 
