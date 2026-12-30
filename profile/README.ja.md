@@ -6,13 +6,15 @@
 Code it. Mix it. Taste it.
 
 公式サイト: https://aurorasauce.vercel.app
-- [aurorasauce-site](https://github.com/aurora-sauce/aurorasauce-site) — 公式サイトとプレイグラウンド
-- [vscode-aurorasauce](https://github.com/aurora-sauce/vscode-aurorasauce) — VS Code拡張
 
 ## リポジトリ
 
 - [aurorasauce](https://github.com/aurora-sauce/aurorasauce) — 処理系、
-  サンプル、プレイグラウンド、ドキュメント
+  サンプル、ドキュメント
+- [aurorasauce-site](https://github.com/aurora-sauce/aurorasauce-site) —
+  公式サイトとプレイグラウンド
+- [vscode-aurorasauce](https://github.com/aurora-sauce/vscode-aurorasauce) —
+  VS Code拡張
 
 ## 注意
 
