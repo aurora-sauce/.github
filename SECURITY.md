@@ -1,25 +1,17 @@
-# 🔐 Security Policy
+# 🔐 セキュリティポリシー
 
-## 📌 Reporting a vulnerability
+[English](SECURITY.en.md) | [日本語](SECURITY.md)
 
-Please do not open a public issue for security problems. Use
-GitHub's private vulnerability reporting instead:
-**Security** tab of the affected repository →
-**Report a vulnerability**.
+## 📌 脆弱性の報告
 
-If that is not available, open an issue that only says you have a
-security report and asks for a private contact route, without
-including the details.
+セキュリティの問題については、公開イシューを開かないでください。代わりにGitHubの非公開脆弱性報告を使ってください。対象リポジトリの **Security** タブ → **Report a vulnerability** です。
 
-## 🛡️ Scope
+それが使えない場合は、詳細を含めず、セキュリティ報告があることと非公開の連絡方法を尋ねるだけのイシューを開いてください。
 
-Aurora Sauce Language is a learning project. The interpreter runs
-`.asl` programs locally; file and network access from programs is
-intentionally limited. Reports about escaping those limits,
-crashing the interpreter with crafted input, or leaking secrets
-through error messages are in scope.
+## 🛡️ 対象範囲
 
-## ⏱️ Response
+Aurora Sauce Languageは学習用プロジェクトです。インタプリタは `.asl` プログラムをローカルで実行し、プログラムからのファイル・ネットワークアクセスは意図的に制限されています。それらの制限からの脱出、細工した入力によるインタプリタのクラッシュ、エラーメッセージを通じた秘密の漏洩に関する報告が対象です。
 
-This is a small personal project, so responses may take a while.
-Fixes land in the next patch release where practical.
+## ⏱️ 対応
+
+小さな個人プロジェクトのため、対応には時間がかかる場合があります。修正は、可能な範囲で次回のパッチリリースに入ります。
