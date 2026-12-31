@@ -1,23 +1,36 @@
+![aurorasauce バナー：オーロラ色の湯気が立つソースの器とトマト](../assets/aurorasauce-banner.jpg)
+
 # 🍅 Aurora Sauce Language
 
-[English](README.md) | [日本語](README.ja.md)
+![aurorasauce の流れ図：材料、レシピ、味見、仕上げる](../assets/aurorasauce-flow.jpg)
 
-A small, cooking-themed programming language for learning.
+[日本語](README.md) | [English](README.en.md)
+
+料理レシピ風の、学習用の小さなプログラミング言語です。
 Code it. Mix it. Taste it.
 
-Official site: https://aurorasauce.vercel.app
+公式サイト: https://aurorasauce.vercel.app
 
-## Repositories
+## 導入
 
-- [aurorasauce](https://github.com/aurora-sauce/aurorasauce) — The
-  interpreter, examples, and documentation
+```bash
+python -m pip install aurora-sauce-language
+asl --version
+```
+
+VS Code拡張はマーケットプレイスで[Aurora Sauce Language](https://marketplace.visualstudio.com/items?itemName=i-mabu.aurorasauce)として公開しています。
+
+## リポジトリ
+
+- [aurorasauce](https://github.com/aurora-sauce/aurorasauce) — 処理系、
+  サンプル、ドキュメント
 - [aurorasauce-site](https://github.com/aurora-sauce/aurorasauce-site) —
-  Official site and playground
+  公式サイトとプレイグラウンド
 - [vscode-aurorasauce](https://github.com/aurora-sauce/vscode-aurorasauce) —
-  VS Code extension
+  VS Code拡張
 
-## Notes
+## 注意
 
-Aurora Sauce Language (ASL) is an early-stage learning project, so the
-language and its implementation can still change. User-facing messages
-and error messages are in Japanese.
+Aurora Sauce Language（ASL）は開発初期の学習用プロジェクトのため、
+言語仕様や実装は今後も変わることがあります。表示やエラーメッセージは
+日本語です。
