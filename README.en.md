@@ -1,3 +1,5 @@
+![aurorasauce banner: a bowl of sauce with aurora-colored steam and tomatoes](assets/aurorasauce-banner.jpg)
+
 # 🍅 aurorasauce/.github
 
 [日本語](README.md) | [English](README.en.md)
