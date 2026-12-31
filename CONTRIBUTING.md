@@ -1,5 +1,7 @@
 # 🤝 コントリビューション
 
+![aurorasauce 説明画像：オーロラ色の鍋と幾何学図形](assets/aurorasauce-docs.jpg)
+
 [English](CONTRIBUTING.en.md) | [日本語](CONTRIBUTING.md)
 
 Aurora Sauce Language への関心をありがとうございます。この

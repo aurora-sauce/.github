@@ -1,5 +1,7 @@
 # 🔐 Security Policy
 
+![aurorasauce illustration: aurora-colored pot with geometric shapes](assets/aurorasauce-docs.jpg)
+
 [English](SECURITY.en.md) | [日本語](SECURITY.md)
 
 ## 📌 Reporting a vulnerability

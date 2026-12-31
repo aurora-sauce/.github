@@ -2,6 +2,8 @@
 
 # 🍅 Aurora Sauce Language
 
+![aurorasauce の流れ図：材料、レシピ、味見、仕上げる](../assets/aurorasauce-flow.jpg)
+
 [日本語](README.md) | [English](README.en.md)
 
 料理レシピ風の、学習用の小さなプログラミング言語です。

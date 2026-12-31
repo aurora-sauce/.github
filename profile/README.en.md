@@ -2,6 +2,8 @@
 
 # 🍅 Aurora Sauce Language
 
+![aurorasauce illustration: aurora-colored pot with geometric shapes](../assets/aurorasauce-docs.jpg)
+
 [日本語](README.md) | [English](README.en.md)
 
 A small, cooking-themed programming language for learning.

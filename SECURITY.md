@@ -1,5 +1,7 @@
 # 🔐 セキュリティポリシー
 
+![aurorasauce 説明画像：オーロラ色の鍋と幾何学図形](assets/aurorasauce-docs.jpg)
+
 [English](SECURITY.en.md) | [日本語](SECURITY.md)
 
 ## 📌 脆弱性の報告
