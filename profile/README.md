@@ -7,6 +7,15 @@ Code it. Mix it. Taste it.
 
 公式サイト: https://aurorasauce.vercel.app
 
+## 導入
+
+```bash
+python -m pip install aurora-sauce-language
+asl --version
+```
+
+VS Code拡張はマーケットプレイスで[Aurora Sauce Language](https://marketplace.visualstudio.com/items?itemName=i-mabu.aurorasauce)として公開しています。
+
 ## リポジトリ
 
 - [aurorasauce](https://github.com/aurora-sauce/aurorasauce) — 処理系、

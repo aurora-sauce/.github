@@ -7,6 +7,15 @@ Code it. Mix it. Taste it.
 
 Official site: https://aurorasauce.vercel.app
 
+## Install
+
+```bash
+python -m pip install aurora-sauce-language
+asl --version
+```
+
+The VS Code extension is on the Marketplace as [Aurora Sauce Language](https://marketplace.visualstudio.com/items?itemName=i-mabu.aurorasauce).
+
 ## Repositories
 
 - [aurorasauce](https://github.com/aurora-sauce/aurorasauce) — The
