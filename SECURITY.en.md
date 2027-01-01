@@ -23,8 +23,8 @@ If the form is unavailable, open an issue that only asks for a private contact r
 
 | Item | Details |
 | --- | --- |
-| Supported versions | Latest published releases only (core `v2.71.0` / VS Code extension `v0.1.3`) |
-| In-scope reports | Escaping intentional file/network access limits, crashing the runtime with crafted input, leaking secrets via errors or logs |
+| Supported versions | Latest published releases only (core `v2.71.0` / VS Code extension `v0.1.4`) |
+| In-scope reports | Crashing the runtime with crafted input, leaking secrets via errors or logs, unintended external transmission or file I/O in the browser playground, or unsafe behavior in the VS Code extension (core `asl` intentionally provides file/path built-ins and has no `.asl` network I/O built-ins) |
 | Helpful details | Affected repository and version (`asl --version`, etc.), runtime (Go / Rust / Python), minimal `.asl` reproducer |
 
 ## ⏱️ Response Expectations
