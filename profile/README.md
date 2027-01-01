@@ -15,7 +15,7 @@
 | 対象用途 | 料理レシピ風の学習用プログラミング言語（拡張子 `.asl`、コマンド `asl`） |
 | 状態 | 開発中（初期開発段階・言語仕様と実装は変更される場合あり） |
 | 公開中の本体版 | [`v2.71.0`](https://github.com/aurora-sauce/aurorasauce/releases/tag/v2.71.0)（2026-12-31 公開） |
-| 公開中の VS Code 拡張 | [`v0.1.3`](https://github.com/aurora-sauce/vscode-aurorasauce/releases/tag/v0.1.3)（Marketplace: `i-mabu.aurorasauce`） |
+| 公開中の VS Code 拡張 | [`v0.1.4`](https://github.com/aurora-sauce/vscode-aurorasauce/releases/tag/v0.1.4)（Marketplace: `i-mabu.aurorasauce`） |
 | 公式サイト | https://aurorasauce.vercel.app |
 | プレイグラウンド | https://aurorasauce.vercel.app/playground |
 | ライセンス | Apache License 2.0 |
@@ -41,19 +41,19 @@ asl run examples/hello.asl
 
 ## 🧩 エディタ支援（VS Code 拡張）
 
-[vscode-aurorasauce](https://github.com/aurora-sauce/vscode-aurorasauce) の `v0.1.3` は、VS Code Marketplace と GitHub Releases の両方から導入できます。
+[vscode-aurorasauce](https://github.com/aurora-sauce/vscode-aurorasauce) の `v0.1.4` は、VS Code Marketplace と GitHub Releases の両方から導入できます。
 
 | 導入方法 | 入手先・ID | 特徴 |
 | --- | --- | --- |
 | VS Code Marketplace | [Aurora Sauce Language (`i-mabu.aurorasauce`)](https://marketplace.visualstudio.com/items?itemName=i-mabu.aurorasauce) | 拡張機能ビューから検索して導入・自動更新 |
-| GitHub Release（VSIX） | [`aurorasauce-vscode-0.1.3.vsix`](https://github.com/aurora-sauce/vscode-aurorasauce/releases/tag/v0.1.3) | 版固定・オフライン導入（`SHA256SUMS` 添付） |
+| GitHub Release（VSIX） | [`aurorasauce-vscode-0.1.4.vsix`](https://github.com/aurora-sauce/vscode-aurorasauce/releases/tag/v0.1.4) | 版固定・オフライン導入（`SHA256SUMS` 添付） |
 
 ## 🗂️ リポジトリ一覧
 
 | リポジトリ | 役割 | 最新公開版 / 公開先 |
 | --- | --- | --- |
 | [`aurora-sauce/aurorasauce`](https://github.com/aurora-sauce/aurorasauce) | 処理系（Go / Rust / Python）、サンプル、ドキュメント | [`v2.71.0`](https://github.com/aurora-sauce/aurorasauce/releases/tag/v2.71.0) / [PyPI](https://pypi.org/project/aurora-sauce-language/) |
-| [`aurora-sauce/vscode-aurorasauce`](https://github.com/aurora-sauce/vscode-aurorasauce) | VS Code 拡張（ハイライト、スニペット、補完、ホバー、診断、整形、実行） | [`v0.1.3`](https://github.com/aurora-sauce/vscode-aurorasauce/releases/tag/v0.1.3) / [Marketplace](https://marketplace.visualstudio.com/items?itemName=i-mabu.aurorasauce) |
+| [`aurora-sauce/vscode-aurorasauce`](https://github.com/aurora-sauce/vscode-aurorasauce) | VS Code 拡張（ハイライト、スニペット、補完、ホバー、診断、整形、実行） | [`v0.1.4`](https://github.com/aurora-sauce/vscode-aurorasauce/releases/tag/v0.1.4) / [Marketplace](https://marketplace.visualstudio.com/items?itemName=i-mabu.aurorasauce) |
 | [`aurora-sauce/aurorasauce-site`](https://github.com/aurora-sauce/aurorasauce-site) | 公式サイトとブラウザ版プレイグラウンド（静的 HTML / CSS / JS） | https://aurorasauce.vercel.app |
 | [`aurora-sauce/.github`](https://github.com/aurora-sauce/.github) | 組織プロフィールと共通コミュニティファイル・テンプレート | `main`（組織全体の既定） |
 

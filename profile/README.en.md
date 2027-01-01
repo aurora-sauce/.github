@@ -15,7 +15,7 @@ A small, cooking-themed programming language for learning. **Code it. Mix it. Ta
 | Purpose | Recipe-inspired educational programming language (`.asl` files, `asl` command) |
 | Status | Early development (language specification and implementation may still change) |
 | Latest core release | [`v2.71.0`](https://github.com/aurora-sauce/aurorasauce/releases/tag/v2.71.0) (published 2026-12-31) |
-| Latest VS Code extension | [`v0.1.3`](https://github.com/aurora-sauce/vscode-aurorasauce/releases/tag/v0.1.3) (Marketplace: `i-mabu.aurorasauce`) |
+| Latest VS Code extension | [`v0.1.4`](https://github.com/aurora-sauce/vscode-aurorasauce/releases/tag/v0.1.4) (Marketplace: `i-mabu.aurorasauce`) |
 | Official site | https://aurorasauce.vercel.app |
 | Playground | https://aurorasauce.vercel.app/playground |
 | License | Apache License 2.0 |
@@ -41,19 +41,19 @@ To try basic syntax without installing anything, open the browser [playground](h
 
 ## 🧩 Editor Support (VS Code Extension)
 
-[vscode-aurorasauce](https://github.com/aurora-sauce/vscode-aurorasauce) `v0.1.3` is available on both the VS Code Marketplace and GitHub Releases.
+[vscode-aurorasauce](https://github.com/aurora-sauce/vscode-aurorasauce) `v0.1.4` is available on both the VS Code Marketplace and GitHub Releases.
 
 | Method | Link / ID | Notes |
 | --- | --- | --- |
 | VS Code Marketplace | [Aurora Sauce Language (`i-mabu.aurorasauce`)](https://marketplace.visualstudio.com/items?itemName=i-mabu.aurorasauce) | Search in Extensions view for install and automatic updates |
-| GitHub Release (VSIX) | [`aurorasauce-vscode-0.1.3.vsix`](https://github.com/aurora-sauce/vscode-aurorasauce/releases/tag/v0.1.3) | Version pinning and offline install (`SHA256SUMS` included) |
+| GitHub Release (VSIX) | [`aurorasauce-vscode-0.1.4.vsix`](https://github.com/aurora-sauce/vscode-aurorasauce/releases/tag/v0.1.4) | Version pinning and offline install (`SHA256SUMS` included) |
 
 ## 🗂️ Repositories
 
 | Repository | Role | Latest Published / Live URL |
 | --- | --- | --- |
 | [`aurora-sauce/aurorasauce`](https://github.com/aurora-sauce/aurorasauce) | Core runtimes (Go / Rust / Python), examples, documentation | [`v2.71.0`](https://github.com/aurora-sauce/aurorasauce/releases/tag/v2.71.0) / [PyPI](https://pypi.org/project/aurora-sauce-language/) |
-| [`aurora-sauce/vscode-aurorasauce`](https://github.com/aurora-sauce/vscode-aurorasauce) | VS Code extension (highlighting, snippets, completion, hover, diagnostics, formatting, run) | [`v0.1.3`](https://github.com/aurora-sauce/vscode-aurorasauce/releases/tag/v0.1.3) / [Marketplace](https://marketplace.visualstudio.com/items?itemName=i-mabu.aurorasauce) |
+| [`aurora-sauce/vscode-aurorasauce`](https://github.com/aurora-sauce/vscode-aurorasauce) | VS Code extension (highlighting, snippets, completion, hover, diagnostics, formatting, run) | [`v0.1.4`](https://github.com/aurora-sauce/vscode-aurorasauce/releases/tag/v0.1.4) / [Marketplace](https://marketplace.visualstudio.com/items?itemName=i-mabu.aurorasauce) |
 | [`aurora-sauce/aurorasauce-site`](https://github.com/aurora-sauce/aurorasauce-site) | Official site and browser playground (static HTML / CSS / JS) | https://aurorasauce.vercel.app |
 | [`aurora-sauce/.github`](https://github.com/aurora-sauce/.github) | Organization profile and shared community defaults | `main` (organization defaults) |
 

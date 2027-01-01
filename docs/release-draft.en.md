@@ -29,7 +29,7 @@ Draft preparation for the next update to the `aurora-sauce` organization profile
 
 ### General
 
-- Enhance: Table-based layout, alignment with published releases (`v2.71.0` / `v0.1.3`), and stronger CI checks.
+- Enhance: Table-based layout, alignment with published releases (`v2.71.0` / `v0.1.4`), and stronger CI checks.
 
 ### Verification
 
