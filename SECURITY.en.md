@@ -2,28 +2,34 @@
 
 ![aurorasauce illustration: aurora-colored pot with geometric shapes](assets/aurorasauce-docs.jpg)
 
-[English](SECURITY.en.md) | [日本語](SECURITY.md)
+[日本語](SECURITY.md) | [English](SECURITY.en.md)
 
-## 📌 Reporting a vulnerability
+Please **do not open a public issue** for security vulnerabilities. Do not include secrets, credentials, or personal information in any report.
 
-Please do not open a public issue for security problems. Use
-GitHub's private vulnerability reporting instead:
-**Security** tab of the affected repository →
-**Report a vulnerability**.
+## 📬 Private Reporting Channels
 
-If that is not available, open an issue that only says you have a
-security report and asks for a private contact route, without
-including the details.
+GitHub Private Vulnerability Reporting is enabled on the core repository `aurora-sauce/aurorasauce`. For vulnerabilities in the extension, website, or `.github` repository, please submit them through the `aurora-sauce/aurorasauce` private advisory form and note the affected repository.
 
-## 🛡️ Scope
+| Repository | Private Vulnerability Reporting | How to Report |
+| --- | --- | --- |
+| [`aurora-sauce/aurorasauce`](https://github.com/aurora-sauce/aurorasauce/security/advisories/new) | **Enabled** | **Security** tab → **Report a vulnerability** |
+| `aurora-sauce/vscode-aurorasauce` | Disabled | Report via [`aurora-sauce/aurorasauce` private advisory](https://github.com/aurora-sauce/aurorasauce/security/advisories/new) naming the repo |
+| `aurora-sauce/aurorasauce-site` | Disabled | Report via [`aurora-sauce/aurorasauce` private advisory](https://github.com/aurora-sauce/aurorasauce/security/advisories/new) naming the repo |
+| `aurora-sauce/.github` | Disabled | Report via [`aurora-sauce/aurorasauce` private advisory](https://github.com/aurora-sauce/aurorasauce/security/advisories/new) naming the repo |
 
-Aurora Sauce Language is a learning project. The interpreter runs
-`.asl` programs locally; file and network access from programs is
-intentionally limited. Reports about escaping those limits,
-crashing the interpreter with crafted input, or leaking secrets
-through error messages are in scope.
+If the form is unavailable, open an issue that only asks for a private contact route without sharing any vulnerability details.
 
-## ⏱️ Response
+## 🛡️ Supported Versions & Scope
 
-This is a small personal project, so responses may take a while.
-Fixes land in the next patch release where practical.
+| Item | Details |
+| --- | --- |
+| Supported versions | Latest published releases only (core `v2.71.0` / VS Code extension `v0.1.3`) |
+| In-scope reports | Escaping intentional file/network access limits, crashing the runtime with crafted input, leaking secrets via errors or logs |
+| Helpful details | Affected repository and version (`asl --version`, etc.), runtime (Go / Rust / Python), minimal `.asl` reproducer |
+
+## ⏱️ Response Expectations
+
+| Item | Expectation |
+| --- | --- |
+| Response time | Small personal project; replies and triage may take a while |
+| Remediation | Confirmed fixes land in the next patch release where practical |

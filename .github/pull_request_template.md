@@ -4,5 +4,7 @@
 
 ## ✅ Checks / 確認
 
-- [ ] Tests pass locally / ローカルでテストが通る
-- [ ] README / CHANGELOG updated if needed / 必要ならREADME・変更履歴を更新
+- [ ] Local checks / CI pass / ローカル検査・CI が通る
+- [ ] `README` / `CHANGELOG` updated if needed / 必要なら README・更新履歴を更新
+- [ ] Unreleased changes not described as published / 未リリース変更を公開済みとして書いていない
+- [ ] No secrets or tokens included / 秘密情報・トークンを含めていない

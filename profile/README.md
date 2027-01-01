@@ -6,31 +6,61 @@
 
 [日本語](README.md) | [English](README.en.md)
 
-料理レシピ風の、学習用の小さなプログラミング言語です。
-Code it. Mix it. Taste it.
+オーロラソースをテーマにした、学習用の小さなプログラミング言語処理系です。**Code it. Mix it. Taste it.**
 
-公式サイト: https://aurorasauce.vercel.app
+## 📌 概要
 
-## 導入
+| 項目 | 内容 |
+| --- | --- |
+| 対象用途 | 料理レシピ風の学習用プログラミング言語（拡張子 `.asl`、コマンド `asl`） |
+| 状態 | 開発中（初期開発段階・言語仕様と実装は変更される場合あり） |
+| 公開中の本体版 | [`v2.71.0`](https://github.com/aurora-sauce/aurorasauce/releases/tag/v2.71.0)（2026-12-31 公開） |
+| 公開中の VS Code 拡張 | [`v0.1.3`](https://github.com/aurora-sauce/vscode-aurorasauce/releases/tag/v0.1.3)（Marketplace: `i-mabu.aurorasauce`） |
+| 公式サイト | https://aurorasauce.vercel.app |
+| プレイグラウンド | https://aurorasauce.vercel.app/playground |
+| ライセンス | Apache License 2.0 |
+
+## 📦 導入（公開済みリリース）
+
+最新公開リリース [`v2.71.0`](https://github.com/aurora-sauce/aurorasauce/releases/tag/v2.71.0) では、単体バイナリ（Go 版 / Rust 版）と PyPI パッケージを配布しています。単体バイナリには検証用の `SHA256SUMS` も添付しています。
+
+| 配布形態 | 対象環境 | Python | 入手先 / 導入コマンド | 備考 |
+| --- | --- | --- | --- | --- |
+| Go 単体バイナリ | Linux (amd64 / arm64)・macOS (arm64)・Windows (amd64) | 不要 | [GitHub Releases](https://github.com/aurora-sauce/aurorasauce/releases/tag/v2.71.0) の `asl-go-<os>-<arch>` | `run` / `repl` / `check` / `format` / `lsp` を単一ファイルに収録 |
+| Rust 単体バイナリ | Linux (amd64 / arm64)・macOS (arm64)・Windows (amd64) | 不要 | [GitHub Releases](https://github.com/aurora-sauce/aurorasauce/releases/tag/v2.71.0) の `asl-rust-<os>-<arch>` | Go 版と同じ CLI を単一ファイルに収録 |
+| PyPI（Python 版） | Python 3.11+ | 必要 | `python -m pip install aurora-sauce-language` | `aurora-sauce-language` `2.71.0`（wheel / sdist 配布あり） |
 
 ```bash
+# 📌 導入後の動作確認（PyPI 版の例）
 python -m pip install aurora-sauce-language
 asl --version
+asl run examples/hello.asl
 ```
 
-VS Code拡張はマーケットプレイスで[Aurora Sauce Language](https://marketplace.visualstudio.com/items?itemName=i-mabu.aurorasauce)として公開しています。
+インストールせずに基本構文だけ試したい場合は、ブラウザ内の [プレイグラウンド](https://aurorasauce.vercel.app/playground)（外部送信なし）が使えます。
 
-## リポジトリ
+## 🧩 エディタ支援（VS Code 拡張）
 
-- [aurorasauce](https://github.com/aurora-sauce/aurorasauce) — 処理系、
-  サンプル、ドキュメント
-- [aurorasauce-site](https://github.com/aurora-sauce/aurorasauce-site) —
-  公式サイトとプレイグラウンド
-- [vscode-aurorasauce](https://github.com/aurora-sauce/vscode-aurorasauce) —
-  VS Code拡張
+[vscode-aurorasauce](https://github.com/aurora-sauce/vscode-aurorasauce) の `v0.1.3` は、VS Code Marketplace と GitHub Releases の両方から導入できます。
 
-## 注意
+| 導入方法 | 入手先・ID | 特徴 |
+| --- | --- | --- |
+| VS Code Marketplace | [Aurora Sauce Language (`i-mabu.aurorasauce`)](https://marketplace.visualstudio.com/items?itemName=i-mabu.aurorasauce) | 拡張機能ビューから検索して導入・自動更新 |
+| GitHub Release（VSIX） | [`aurorasauce-vscode-0.1.3.vsix`](https://github.com/aurora-sauce/vscode-aurorasauce/releases/tag/v0.1.3) | 版固定・オフライン導入（`SHA256SUMS` 添付） |
 
-Aurora Sauce Language（ASL）は開発初期の学習用プロジェクトのため、
-言語仕様や実装は今後も変わることがあります。表示やエラーメッセージは
-日本語です。
+## 🗂️ リポジトリ一覧
+
+| リポジトリ | 役割 | 最新公開版 / 公開先 |
+| --- | --- | --- |
+| [`aurora-sauce/aurorasauce`](https://github.com/aurora-sauce/aurorasauce) | 処理系（Go / Rust / Python）、サンプル、ドキュメント | [`v2.71.0`](https://github.com/aurora-sauce/aurorasauce/releases/tag/v2.71.0) / [PyPI](https://pypi.org/project/aurora-sauce-language/) |
+| [`aurora-sauce/vscode-aurorasauce`](https://github.com/aurora-sauce/vscode-aurorasauce) | VS Code 拡張（ハイライト、スニペット、補完、ホバー、診断、整形、実行） | [`v0.1.3`](https://github.com/aurora-sauce/vscode-aurorasauce/releases/tag/v0.1.3) / [Marketplace](https://marketplace.visualstudio.com/items?itemName=i-mabu.aurorasauce) |
+| [`aurora-sauce/aurorasauce-site`](https://github.com/aurora-sauce/aurorasauce-site) | 公式サイトとブラウザ版プレイグラウンド（静的 HTML / CSS / JS） | https://aurorasauce.vercel.app |
+| [`aurora-sauce/.github`](https://github.com/aurora-sauce/.github) | 組織プロフィールと共通コミュニティファイル・テンプレート | `main`（組織全体の既定） |
+
+## 📝 注意事項
+
+| 項目 | 内容 |
+| --- | --- |
+| 言語仕様 | 初期開発段階のため、仕様や実装は今後も変わる場合があります |
+| 表示言語 | ユーザー向けメッセージ・エラーメッセージは日本語です |
+| 実行制限 | プログラムからのファイル・ネットワークアクセスは意図的に制限されています |
