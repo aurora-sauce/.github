@@ -9,12 +9,15 @@ labels: bug
 ## 🔁 Steps to reproduce / 再現手順
 
 ```asl
-# smallest .asl file that reproduces it / 再現する最小の .asl
+# 📌 再現する最小の .asl / smallest .asl file that reproduces it
 ```
 
 ## 💡 Expected behavior / 期待する挙動
 
 ## 🖥️ Environment / 環境
 
-- Version (`asl --version`):
-- OS:
+| Item / 項目 | Value / 値 |
+| --- | --- |
+| Version (`asl --version`) | |
+| Runtime / 実行系 (`Go` / `Rust` / `Python`) | |
+| OS | |

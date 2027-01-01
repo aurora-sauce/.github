@@ -6,31 +6,61 @@
 
 [日本語](README.md) | [English](README.en.md)
 
-A small, cooking-themed programming language for learning.
-Code it. Mix it. Taste it.
+A small, cooking-themed programming language for learning. **Code it. Mix it. Taste it.**
 
-Official site: https://aurorasauce.vercel.app
+## 📌 Overview
 
-## Install
+| Item | Details |
+| --- | --- |
+| Purpose | Recipe-inspired educational programming language (`.asl` files, `asl` command) |
+| Status | Early development (language specification and implementation may still change) |
+| Latest core release | [`v2.71.0`](https://github.com/aurora-sauce/aurorasauce/releases/tag/v2.71.0) (published 2026-12-31) |
+| Latest VS Code extension | [`v0.1.3`](https://github.com/aurora-sauce/vscode-aurorasauce/releases/tag/v0.1.3) (Marketplace: `i-mabu.aurorasauce`) |
+| Official site | https://aurorasauce.vercel.app |
+| Playground | https://aurorasauce.vercel.app/playground |
+| License | Apache License 2.0 |
+
+## 📦 Install (Published Releases)
+
+The latest published release [`v2.71.0`](https://github.com/aurora-sauce/aurorasauce/releases/tag/v2.71.0) distributes standalone binaries (Go and Rust) alongside the PyPI package, with `SHA256SUMS` for verification.
+
+| Distribution | Platforms | Python | Source / Command | Notes |
+| --- | --- | --- | --- | --- |
+| Go standalone binary | Linux (amd64 / arm64), macOS (arm64), Windows (amd64) | Not required | `asl-go-<os>-<arch>` from [GitHub Releases](https://github.com/aurora-sauce/aurorasauce/releases/tag/v2.71.0) | Single binary with `run` / `repl` / `check` / `format` / `lsp` |
+| Rust standalone binary | Linux (amd64 / arm64), macOS (arm64), Windows (amd64) | Not required | `asl-rust-<os>-<arch>` from [GitHub Releases](https://github.com/aurora-sauce/aurorasauce/releases/tag/v2.71.0) | Same CLI as the Go build in a single binary |
+| PyPI (Python runtime) | Python 3.11+ | Required | `python -m pip install aurora-sauce-language` | `aurora-sauce-language` `2.71.0` (wheel and sdist available) |
 
 ```bash
+# 📌 Verify installation (PyPI example)
 python -m pip install aurora-sauce-language
 asl --version
+asl run examples/hello.asl
 ```
 
-The VS Code extension is on the Marketplace as [Aurora Sauce Language](https://marketplace.visualstudio.com/items?itemName=i-mabu.aurorasauce).
+To try basic syntax without installing anything, open the browser [playground](https://aurorasauce.vercel.app/playground) (runs locally in your browser).
 
-## Repositories
+## 🧩 Editor Support (VS Code Extension)
 
-- [aurorasauce](https://github.com/aurora-sauce/aurorasauce) — The
-  interpreter, examples, and documentation
-- [aurorasauce-site](https://github.com/aurora-sauce/aurorasauce-site) —
-  Official site and playground
-- [vscode-aurorasauce](https://github.com/aurora-sauce/vscode-aurorasauce) —
-  VS Code extension
+[vscode-aurorasauce](https://github.com/aurora-sauce/vscode-aurorasauce) `v0.1.3` is available on both the VS Code Marketplace and GitHub Releases.
 
-## Notes
+| Method | Link / ID | Notes |
+| --- | --- | --- |
+| VS Code Marketplace | [Aurora Sauce Language (`i-mabu.aurorasauce`)](https://marketplace.visualstudio.com/items?itemName=i-mabu.aurorasauce) | Search in Extensions view for install and automatic updates |
+| GitHub Release (VSIX) | [`aurorasauce-vscode-0.1.3.vsix`](https://github.com/aurora-sauce/vscode-aurorasauce/releases/tag/v0.1.3) | Version pinning and offline install (`SHA256SUMS` included) |
 
-Aurora Sauce Language (ASL) is an early-stage learning project, so the
-language and its implementation can still change. User-facing messages
-and error messages are in Japanese.
+## 🗂️ Repositories
+
+| Repository | Role | Latest Published / Live URL |
+| --- | --- | --- |
+| [`aurora-sauce/aurorasauce`](https://github.com/aurora-sauce/aurorasauce) | Core runtimes (Go / Rust / Python), examples, documentation | [`v2.71.0`](https://github.com/aurora-sauce/aurorasauce/releases/tag/v2.71.0) / [PyPI](https://pypi.org/project/aurora-sauce-language/) |
+| [`aurora-sauce/vscode-aurorasauce`](https://github.com/aurora-sauce/vscode-aurorasauce) | VS Code extension (highlighting, snippets, completion, hover, diagnostics, formatting, run) | [`v0.1.3`](https://github.com/aurora-sauce/vscode-aurorasauce/releases/tag/v0.1.3) / [Marketplace](https://marketplace.visualstudio.com/items?itemName=i-mabu.aurorasauce) |
+| [`aurora-sauce/aurorasauce-site`](https://github.com/aurora-sauce/aurorasauce-site) | Official site and browser playground (static HTML / CSS / JS) | https://aurorasauce.vercel.app |
+| [`aurora-sauce/.github`](https://github.com/aurora-sauce/.github) | Organization profile and shared community defaults | `main` (organization defaults) |
+
+## 📝 Notes
+
+| Item | Details |
+| --- | --- |
+| Specification | Early-stage learning project; syntax and behavior may still evolve |
+| Language | User-facing messages and error messages are in Japanese |
+| Sandbox limits | File and network access from `.asl` programs is intentionally restricted |

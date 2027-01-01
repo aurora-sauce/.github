@@ -2,18 +2,34 @@
 
 ![aurorasauce 説明画像：オーロラ色の鍋と幾何学図形](assets/aurorasauce-docs.jpg)
 
-[English](SECURITY.en.md) | [日本語](SECURITY.md)
+[日本語](SECURITY.md) | [English](SECURITY.en.md)
 
-## 📌 脆弱性の報告
+セキュリティ上の脆弱性については、**公開 Issue を開かないでください**。秘密鍵や認証情報、個人情報を報告へ含めないでください。
 
-セキュリティの問題については、公開イシューを開かないでください。代わりにGitHubの非公開脆弱性報告を使ってください。対象リポジトリの **Security** タブ → **Report a vulnerability** です。
+## 📬 非公開の報告ルート
 
-それが使えない場合は、詳細を含めず、セキュリティ報告があることと非公開の連絡方法を尋ねるだけのイシューを開いてください。
+`aurora-sauce` 組織では、本体リポジトリ `aurora-sauce/aurorasauce` で GitHub の非公開脆弱性報告（Private Vulnerability Reporting）を有効にしています。拡張・サイト・共通リポジトリの脆弱性も、対象リポジトリ名を明記して `aurora-sauce/aurorasauce` の非公開報告フォームへお送りください。
 
-## 🛡️ 対象範囲
+| リポジトリ | GitHub 非公開脆弱性報告 | 報告方法 |
+| --- | --- | --- |
+| [`aurora-sauce/aurorasauce`](https://github.com/aurora-sauce/aurorasauce/security/advisories/new) | **有効** | **Security** タブ → **Report a vulnerability** から非公開で報告 |
+| `aurora-sauce/vscode-aurorasauce` | 無効 | [`aurora-sauce/aurorasauce` の非公開報告](https://github.com/aurora-sauce/aurorasauce/security/advisories/new) へ対象リポジトリ名を明記して報告 |
+| `aurora-sauce/aurorasauce-site` | 無効 | [`aurora-sauce/aurorasauce` の非公開報告](https://github.com/aurora-sauce/aurorasauce/security/advisories/new) へ対象リポジトリ名を明記して報告 |
+| `aurora-sauce/.github` | 無効 | [`aurora-sauce/aurorasauce` の非公開報告](https://github.com/aurora-sauce/aurorasauce/security/advisories/new) へ対象リポジトリ名を明記して報告 |
 
-Aurora Sauce Languageは学習用プロジェクトです。インタプリタは `.asl` プログラムをローカルで実行し、プログラムからのファイル・ネットワークアクセスは意図的に制限されています。それらの制限からの脱出、細工した入力によるインタプリタのクラッシュ、エラーメッセージを通じた秘密の漏洩に関する報告が対象です。
+上記のフォームが利用できない場合は、詳細を書かずに「セキュリティ報告があるため非公開の連絡経路を希望する」旨のみを Issue でお知らせください。
 
-## ⏱️ 対応
+## 🛡️ サポート対象と範囲
 
-小さな個人プロジェクトのため、対応には時間がかかる場合があります。修正は、可能な範囲で次回のパッチリリースに入ります。
+| 項目 | 内容 |
+| --- | --- |
+| サポート対象バージョン | 最新公開リリースのみ（本体 `v2.71.0` / VS Code 拡張 `v0.1.3`） |
+| 対象となる報告 | ファイル・ネットワークアクセス制限の回避、細工した入力による処理系のクラッシュ、エラーやログを通じた秘密情報の漏洩 |
+| 報告に添える情報 | 対象リポジトリとバージョン（`asl --version` 等）、実行系（Go / Rust / Python）、最小の再現 `.asl` |
+
+## ⏱️ 対応方針
+
+| 項目 | 目安 |
+| --- | --- |
+| 応答速度 | 小さな個人プロジェクトのため、返信・調査に時間がかかる場合があります |
+| 修正方針 | 確認できた問題は、可能な範囲で次回のパッチリリースに含めます |
