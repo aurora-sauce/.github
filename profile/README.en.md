@@ -14,7 +14,7 @@ A small, cooking-themed programming language for learning. **Code it. Mix it. Ta
 | --- | --- |
 | Purpose | Recipe-inspired educational programming language (`.asl` files, `asl` command) |
 | Status | Early development (language specification and implementation may still change) |
-| Latest core release | [`v2.71.0`](https://github.com/aurora-sauce/aurorasauce/releases/tag/v2.71.0) (published 2026-12-31) |
+| Latest core release | [`v2.71.3`](https://github.com/aurora-sauce/aurorasauce/releases/tag/v2.71.3) (published 2027-01-01) |
 | Latest VS Code extension | [`v0.1.4`](https://github.com/aurora-sauce/vscode-aurorasauce/releases/tag/v0.1.4) (Marketplace: `i-mabu.aurorasauce`) |
 | Official site | https://aurorasauce.vercel.app |
 | Playground | https://aurorasauce.vercel.app/playground |
@@ -22,18 +22,19 @@ A small, cooking-themed programming language for learning. **Code it. Mix it. Ta
 
 ## 📦 Install (Published Releases)
 
-The latest published release [`v2.71.0`](https://github.com/aurora-sauce/aurorasauce/releases/tag/v2.71.0) distributes standalone binaries (Go and Rust) alongside the PyPI package, with `SHA256SUMS` for verification.
+The latest published release [`v2.71.3`](https://github.com/aurora-sauce/aurorasauce/releases/tag/v2.71.3) distributes one-line installers (`install.sh` / `install.ps1`), standalone binaries (Go and Rust), and the PyPI package, alongside `SHA256SUMS` and Homebrew / Scoop manifests (`asl.rb` / `asl-rust.rb` / `asl.json` / `asl-rust.json`; external tap / bucket unpublished).
 
 | Distribution | Platforms | Python | Source / Command | Notes |
 | --- | --- | --- | --- | --- |
-| Go standalone binary | Linux (amd64 / arm64), macOS (arm64), Windows (amd64) | Not required | `asl-go-<os>-<arch>` from [GitHub Releases](https://github.com/aurora-sauce/aurorasauce/releases/tag/v2.71.0) | Single binary with `run` / `repl` / `check` / `format` / `lsp` |
-| Rust standalone binary | Linux (amd64 / arm64), macOS (arm64), Windows (amd64) | Not required | `asl-rust-<os>-<arch>` from [GitHub Releases](https://github.com/aurora-sauce/aurorasauce/releases/tag/v2.71.0) | Same CLI as the Go build in a single binary |
-| PyPI (Python runtime) | Python 3.11+ | Required | `python -m pip install aurora-sauce-language` | `aurora-sauce-language` `2.71.0` (wheel and sdist available) |
+| One-line installer (recommended) | macOS / Linux / Windows | Not required | `curl -fsSL https://raw.githubusercontent.com/aurora-sauce/aurorasauce/main/install.sh \| sh` / `irm https://raw.githubusercontent.com/aurora-sauce/aurorasauce/main/install.ps1 \| iex` | SHA-256 verified; Go default (`--runtime rust` / `-Runtime rust` for Rust) |
+| Go standalone binary | Linux (amd64 / arm64), macOS (arm64), Windows (amd64) | Not required | `asl-go-<os>-<arch>` from [GitHub Releases](https://github.com/aurora-sauce/aurorasauce/releases/tag/v2.71.3) | Single binary with `run` / `repl` / `check` / `format` / `lsp` / `self-update` |
+| Rust standalone binary | Linux (amd64 / arm64), macOS (arm64), Windows (amd64) | Not required | `asl-rust-<os>-<arch>` from [GitHub Releases](https://github.com/aurora-sauce/aurorasauce/releases/tag/v2.71.3) | Same CLI as the Go build in a single binary |
+| PyPI (Python runtime) | Python 3.11+ | Required | `python -m pip install aurora-sauce-language` | `aurora-sauce-language` `2.71.3` (wheel and sdist available) |
 
 ```bash
-# 📌 Verify installation (PyPI example)
-python -m pip install aurora-sauce-language
+# 📌 Verify installation and check for updates
 asl --version
+asl self-update --check
 asl run examples/hello.asl
 ```
 
@@ -52,7 +53,7 @@ To try basic syntax without installing anything, open the browser [playground](h
 
 | Repository | Role | Latest Published / Live URL |
 | --- | --- | --- |
-| [`aurora-sauce/aurorasauce`](https://github.com/aurora-sauce/aurorasauce) | Core runtimes (Go / Rust / Python), examples, documentation | [`v2.71.0`](https://github.com/aurora-sauce/aurorasauce/releases/tag/v2.71.0) / [PyPI](https://pypi.org/project/aurora-sauce-language/) |
+| [`aurora-sauce/aurorasauce`](https://github.com/aurora-sauce/aurorasauce) | Core runtimes (Go / Rust / Python), examples, documentation | [`v2.71.3`](https://github.com/aurora-sauce/aurorasauce/releases/tag/v2.71.3) / [PyPI](https://pypi.org/project/aurora-sauce-language/2.71.3/) |
 | [`aurora-sauce/vscode-aurorasauce`](https://github.com/aurora-sauce/vscode-aurorasauce) | VS Code extension (highlighting, snippets, completion, hover, diagnostics, formatting, run) | [`v0.1.4`](https://github.com/aurora-sauce/vscode-aurorasauce/releases/tag/v0.1.4) / [Marketplace](https://marketplace.visualstudio.com/items?itemName=i-mabu.aurorasauce) |
 | [`aurora-sauce/aurorasauce-site`](https://github.com/aurora-sauce/aurorasauce-site) | Official site and browser playground (static HTML / CSS / JS) | https://aurorasauce.vercel.app |
 | [`aurora-sauce/.github`](https://github.com/aurora-sauce/.github) | Organization profile and shared community defaults | `main` (organization defaults) |
