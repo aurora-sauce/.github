@@ -63,4 +63,6 @@ To try basic syntax without installing anything, open the browser [playground](h
 | --- | --- |
 | Specification | Early-stage learning project; syntax and behavior may still evolve |
 | Language | User-facing messages and error messages are in Japanese |
-| Sandbox limits | File and network access from `.asl` programs is intentionally restricted |
+| File I/O (core `asl`) | Provides file and path built-ins such as `read_file`, `write_file`, `list_files`, and `delete_file`, operating on UTF-8 files via working-directory-relative or absolute paths |
+| Network (`.asl`) | No network I/O built-ins are provided to `.asl` programs (only string helpers such as URL encoding) |
+| Browser playground | Runs solely in the browser with no external transmission; supports only basic syntax and 29 common built-ins, so `import` and file I/O require core `asl` |

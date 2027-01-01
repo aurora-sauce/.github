@@ -11,6 +11,7 @@ Tracks notable changes to the `aurora-sauce` organization profile and shared com
 | Area | Summary |
 | --- | --- |
 | Profile | Redesigned `profile/README(.en).md` with tables, aligned with published `v2.71.0` (Go / Rust standalone binaries, PyPI, `SHA256SUMS`), VS Code extension `v0.1.3` (Marketplace `i-mabu.aurorasauce`, VSIX), and playground URL |
+| Profile | Clarified `profile/README(.en).md` notes to distinguish core `asl` file/path built-ins (`read_file`, `write_file`, `list_files`, `delete_file`, etc.), the absence of `.asl` network I/O built-ins, and browser playground limits (29-builtin subset, no `import` or file I/O, no external transmission) |
 | Community docs | Converted `README(.en).md`, `CONTRIBUTING(.en).md`, `SECURITY(.en).md`, `SUPPORT(.en).md`, `CODE_OF_CONDUCT(.en).md`, and `docs/release-draft(.en).md` to tables; fixed duplicated English paragraph in `README.md`, heading typo (`aurorasauce/.github`) in `README.en.md`, duplicate link in `SUPPORT.en.md`, and mixed Japanese text in `docs/release-draft.en.md` |
 | Security | Documented per-repository Private Vulnerability Reporting status in `SECURITY(.en).md` (enabled on `aurora-sauce/aurorasauce` only) |
 | Config & CI | Refined `.editorconfig` and issue/PR templates; expanded CI with missing required files, UTF-8/LF/final-newline checks, code-aware relative link checks, issue frontmatter validation, and YAML syntax validation |
