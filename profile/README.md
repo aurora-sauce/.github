@@ -14,7 +14,7 @@
 | --- | --- |
 | 対象用途 | 料理レシピ風の学習用プログラミング言語（拡張子 `.asl`、コマンド `asl`） |
 | 状態 | 開発中（初期開発段階・言語仕様と実装は変更される場合あり） |
-| 公開中の本体版 | [`v2.71.0`](https://github.com/aurora-sauce/aurorasauce/releases/tag/v2.71.0)（2026-12-31 公開） |
+| 公開中の本体版 | [`v2.71.3`](https://github.com/aurora-sauce/aurorasauce/releases/tag/v2.71.3)（2027-01-01 公開） |
 | 公開中の VS Code 拡張 | [`v0.1.4`](https://github.com/aurora-sauce/vscode-aurorasauce/releases/tag/v0.1.4)（Marketplace: `i-mabu.aurorasauce`） |
 | 公式サイト | https://aurorasauce.vercel.app |
 | プレイグラウンド | https://aurorasauce.vercel.app/playground |
@@ -22,18 +22,19 @@
 
 ## 📦 導入（公開済みリリース）
 
-最新公開リリース [`v2.71.0`](https://github.com/aurora-sauce/aurorasauce/releases/tag/v2.71.0) では、単体バイナリ（Go 版 / Rust 版）と PyPI パッケージを配布しています。単体バイナリには検証用の `SHA256SUMS` も添付しています。
+最新公開リリース [`v2.71.3`](https://github.com/aurora-sauce/aurorasauce/releases/tag/v2.71.3) では、ワンラインインストーラー（`install.sh` / `install.ps1`）、単体バイナリ（Go 版 / Rust 版）、PyPI パッケージを配布しています。検証用の `SHA256SUMS` と Homebrew / Scoop マニフェスト（`asl.rb` / `asl-rust.rb` / `asl.json` / `asl-rust.json`、外部 Tap / Bucket は未公開）も添付しています。
 
 | 配布形態 | 対象環境 | Python | 入手先 / 導入コマンド | 備考 |
 | --- | --- | --- | --- | --- |
-| Go 単体バイナリ | Linux (amd64 / arm64)・macOS (arm64)・Windows (amd64) | 不要 | [GitHub Releases](https://github.com/aurora-sauce/aurorasauce/releases/tag/v2.71.0) の `asl-go-<os>-<arch>` | `run` / `repl` / `check` / `format` / `lsp` を単一ファイルに収録 |
-| Rust 単体バイナリ | Linux (amd64 / arm64)・macOS (arm64)・Windows (amd64) | 不要 | [GitHub Releases](https://github.com/aurora-sauce/aurorasauce/releases/tag/v2.71.0) の `asl-rust-<os>-<arch>` | Go 版と同じ CLI を単一ファイルに収録 |
-| PyPI（Python 版） | Python 3.11+ | 必要 | `python -m pip install aurora-sauce-language` | `aurora-sauce-language` `2.71.0`（wheel / sdist 配布あり） |
+| ワンライン導入（推奨） | macOS / Linux / Windows | 不要 | `curl -fsSL https://raw.githubusercontent.com/aurora-sauce/aurorasauce/main/install.sh \| sh` / `irm https://raw.githubusercontent.com/aurora-sauce/aurorasauce/main/install.ps1 \| iex` | SHA-256 検証付き・既定 Go 版（`--runtime rust` / `-Runtime rust` で切替可） |
+| Go 単体バイナリ | Linux (amd64 / arm64)・macOS (arm64)・Windows (amd64) | 不要 | [GitHub Releases](https://github.com/aurora-sauce/aurorasauce/releases/tag/v2.71.3) の `asl-go-<os>-<arch>` | `run` / `repl` / `check` / `format` / `lsp` / `self-update` を単一ファイルに収録 |
+| Rust 単体バイナリ | Linux (amd64 / arm64)・macOS (arm64)・Windows (amd64) | 不要 | [GitHub Releases](https://github.com/aurora-sauce/aurorasauce/releases/tag/v2.71.3) の `asl-rust-<os>-<arch>` | Go 版と同じ CLI を単一ファイルに収録 |
+| PyPI（Python 版） | Python 3.11+ | 必要 | `python -m pip install aurora-sauce-language` | `aurora-sauce-language` `2.71.3`（wheel / sdist 配布あり） |
 
 ```bash
-# 📌 導入後の動作確認（PyPI 版の例）
-python -m pip install aurora-sauce-language
+# 📌 導入後の動作確認と更新チェック
 asl --version
+asl self-update --check
 asl run examples/hello.asl
 ```
 
@@ -52,7 +53,7 @@ asl run examples/hello.asl
 
 | リポジトリ | 役割 | 最新公開版 / 公開先 |
 | --- | --- | --- |
-| [`aurora-sauce/aurorasauce`](https://github.com/aurora-sauce/aurorasauce) | 処理系（Go / Rust / Python）、サンプル、ドキュメント | [`v2.71.0`](https://github.com/aurora-sauce/aurorasauce/releases/tag/v2.71.0) / [PyPI](https://pypi.org/project/aurora-sauce-language/) |
+| [`aurora-sauce/aurorasauce`](https://github.com/aurora-sauce/aurorasauce) | 処理系（Go / Rust / Python）、サンプル、ドキュメント | [`v2.71.3`](https://github.com/aurora-sauce/aurorasauce/releases/tag/v2.71.3) / [PyPI](https://pypi.org/project/aurora-sauce-language/2.71.3/) |
 | [`aurora-sauce/vscode-aurorasauce`](https://github.com/aurora-sauce/vscode-aurorasauce) | VS Code 拡張（ハイライト、スニペット、補完、ホバー、診断、整形、実行） | [`v0.1.4`](https://github.com/aurora-sauce/vscode-aurorasauce/releases/tag/v0.1.4) / [Marketplace](https://marketplace.visualstudio.com/items?itemName=i-mabu.aurorasauce) |
 | [`aurora-sauce/aurorasauce-site`](https://github.com/aurora-sauce/aurorasauce-site) | 公式サイトとブラウザ版プレイグラウンド（静的 HTML / CSS / JS） | https://aurorasauce.vercel.app |
 | [`aurora-sauce/.github`](https://github.com/aurora-sauce/.github) | 組織プロフィールと共通コミュニティファイル・テンプレート | `main`（組織全体の既定） |
